@@ -1,0 +1,146 @@
+/* General Setup (Keep the nice look) */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f0f4f8; /* Very light blue */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+.container {
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 600px;
+}
+
+h1 {
+    text-align: center;
+    color: #004c99; /* Deep blue */
+    margin-bottom: 20px;
+}
+
+/* Selector & Input Styling */
+.selector-section {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+#subject-select {
+    padding: 10px 15px;
+    border: 2px solid #007bff;
+    border-radius: 8px;
+    font-size: 16px;
+    width: 80%;
+    max-width: 300px;
+}
+
+hr {
+    border: 0;
+    height: 1px;
+    background: #ccc;
+    margin: 20px 0;
+}
+
+/* Tool State Management */
+.tool {
+    padding: 15px;
+    border: 1px solid #e0e0e0;
+    border-radius: 10px;
+}
+
+.hidden {
+    display: none;
+}
+
+/* MATH Solver Specific Styles */
+#math-solver .input-group {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 10px;
+}
+
+#math-solver input {
+    width: 60%;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+#solve-math-btn {
+    width: 100%;
+    padding: 10px;
+    background-color: #28a745;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+.results-area {
+    margin-top: 15px;
+    padding: 10px;
+    background-color: #f8f9fa;
+    border-radius: 5px;
+}
+
+/* FLASHCARD Generator Specific Styles */
+#study-topic-input {
+    width: 100%;
+    height: 100px;
+    padding: 10px;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+
+#generate-cards-btn {
+    width: 100%;
+    padding: 10px;
+    background-color: #ffc107; /* Yellow button */
+    color: #333;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.flashcard-output {
+    margin-top: 15px;
+    max-height: 300px;
+    overflow-y: auto;
+    padding: 5px;
+}
+
+.flashcard {
+    background-color: #fffbe6; /* Light yellow background */
+    border: 1px solid #ffeb3b;
+    padding: 15px;
+    margin-bottom: 10px;
+    border-radius: 8px;
+    cursor: pointer;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+
+.flashcard .definition {
+    display: none; /* Hide definition by default */
+    margin-top: 5px;
+    font-size: 14px;
+    color: #555;
+    font-style: italic;
+}
+
+.flashcard.flipped .definition {
+    display: block; /* Show definition when flipped */
+}
+
+.placeholder-text {
+    text-align: center;
+    color: #999;
+}

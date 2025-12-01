@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI Homework Helper</title>
+
+<style>
+    body {
+        margin: 0;
+        font-family: "Poppins", sans-serif;
+        background: linear-gradient(135deg, #6a11cb, #2575fc);
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        padding: 20px;
+    }
+    .card {
+        width: 100%;
+        max-width: 650px;
+        background: white;
+        border-radius: 15px;
+        padding: 30px;
+        box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+    }
+    textarea {
+        width: 100%;
+        padding: 12px;
+        border-radius: 10px;
+        border: 1px solid #ccc;
+        margin: 10px 0 20px;
+        font-size: 15px;
+    }
+    button {
+        width: 100%;
+        padding: 14px;
+        border: none;
+        border-radius: 10px;
+        background: linear-gradient(45deg, #2575fc, #6a11cb);
+        color: white;
+        font-size: 16px;
+        cursor: pointer;
+    }
+    #response {
+        margin-top: 20px;
+        background: #eee;
+        padding: 15px;
+        border-radius: 10px;
+        white-space: pre-wrap;
+        min-height: 80px;
+    }
+</style>
+</head>
+
+<body>
+
+<div class="card">
+    <h1>AI Homework Helper 🤖📚</h1>
+
+    <textarea id="question" rows="4" placeholder="Type your homework question..."></textarea>
+    <button onclick="askAI()">Get Answer</button>
+
+    <div id="response"></div>
+</div>
+
+<script>
+async function askAI() {
+    const question = document.getElementById("question").value;
+    const responseBox = document.getElementById("response");
+
+    responseBox.textContent = "Thinking...";
+
+    const res = await fetch("http://localhost:3000/ask", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ question })
+    });
+
+    const data = await res.json();
+    responseBox.textContent = data.answer;
+}
+</script>
+
+</body>
+</html>

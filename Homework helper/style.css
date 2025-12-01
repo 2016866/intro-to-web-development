@@ -1,0 +1,104 @@
+/* Basic Reset and Setup */
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #f4f7f6; /* Light gray-green background */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+/* Container for the App */
+.container {
+    background-color: #ffffff;
+    padding: 30px 40px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 500px;
+}
+
+h1 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 25px;
+    border-bottom: 2px solid #a3e4d7; /* A subtle separator */
+    padding-bottom: 10px;
+}
+
+/* Input Section Styling */
+.input-section {
+    display: flex;
+    margin-bottom: 20px;
+}
+
+#task-input {
+    flex-grow: 1;
+    padding: 10px;
+    border: 2px solid #ccc;
+    border-radius: 6px 0 0 6px; /* Rounded only on the left */
+    font-size: 16px;
+    transition: border-color 0.3s;
+}
+
+#task-input:focus {
+    outline: none;
+    border-color: #2ecc71; /* Highlight border on focus */
+}
+
+#add-task-btn {
+    background-color: #2ecc71; /* Green button */
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 0 6px 6px 0; /* Rounded only on the right */
+    transition: background-color 0.3s;
+}
+
+#add-task-btn:hover {
+    background-color: #27ae60; /* Darker green on hover */
+}
+
+/* Task List Styling */
+#task-list {
+    list-style: none;
+    padding: 0;
+}
+
+#task-list li {
+    background-color: #ecf0f1;
+    padding: 12px;
+    margin-bottom: 8px;
+    border-radius: 6px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-left: 5px solid #3498db; /* Blue status bar */
+    transition: all 0.3s;
+}
+
+/* Style for completed tasks */
+#task-list li.completed {
+    text-decoration: line-through;
+    opacity: 0.6;
+    border-left-color: #2ecc71; /* Green status bar for completed */
+}
+
+/* Delete Button Styling */
+.delete-btn {
+    background: none;
+    border: none;
+    color: #e74c3c; /* Red color */
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 18px;
+    opacity: 0.7;
+    transition: opacity 0.3s;
+}
+
+.delete-btn:hover {
+    opacity: 1;
+}
